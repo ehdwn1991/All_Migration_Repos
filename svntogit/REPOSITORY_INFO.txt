@@ -1,0 +1,71 @@
+################################################################################
+# Repository Access Information
+# Generated: 2025-10-30 13:48:27
+################################################################################
+
+## SVN Repositories Location
+/workspace/svn-repos/
+
+## Git Repositories Location
+/workspace/git-repos/
+
+## SVN Authentication
+
+### Admin User (Full Access)
+Username: svnadmin
+Password: admin123
+
+### Developer User (Read/Write Access)
+Username: developer
+Password: dev123
+
+### Project-specific Users
+Password: user123
+
+## Projects
+
+### project-alpha
+Description: Web Application
+Team: alice,bob,carol
+SVN URL: file:///workspace/svn-repos/project-alpha/trunk
+Git URL: file:///workspace/git-repos/project-alpha.git
+
+SVN Checkout:
+  svn checkout file:///workspace/svn-repos/project-alpha/trunk project-alpha \
+    --username svnadmin --password admin123
+
+Git Clone:
+  git clone file:///workspace/git-repos/project-alpha.git
+
+---
+
+### project-beta
+Description: API Server
+Team: david,eve,frank
+SVN URL: file:///workspace/svn-repos/project-beta/trunk
+Git URL: file:///workspace/git-repos/project-beta.git
+
+SVN Checkout:
+  svn checkout file:///workspace/svn-repos/project-beta/trunk project-beta \
+    --username svnadmin --password admin123
+
+Git Clone:
+  git clone file:///workspace/git-repos/project-beta.git
+
+---
+
+### project-gamma
+Description: Database Scripts
+Team: grace,henry
+SVN URL: file:///workspace/svn-repos/project-gamma/trunk
+Git URL: file:///workspace/git-repos/project-gamma.git
+
+SVN Checkout:
+  svn checkout file:///workspace/svn-repos/project-gamma/trunk project-gamma \
+    --username svnadmin --password admin123
+
+Git Clone:
+  git clone file:///workspace/git-repos/project-gamma.git
+
+---
+

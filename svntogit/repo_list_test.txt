@@ -1,0 +1,1 @@
+test-project|file:///workspace/svn-test/trunk|admin|'P@ss#w0rd!$&2024'|file:///workspace/git-test.git
